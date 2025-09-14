@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\Work\\Projects\\InforseTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB8B70B-1F27-4128-8E34-E7740C3436C1}|UrlShortener\\UrlShortener.csproj|S:\\Work\\Projects\\InforseTask\\urlshortener\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFB8B70B-1F27-4128-8E34-E7740C3436C1}|UrlShortener\\UrlShortener.csproj|solutionrelative:urlshortener\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BC4B49-3ED1-4BD6-9C5E-26A3AF64B560}|InforsePAL\\InforseTests.csproj|s:\\work\\projects\\inforsetask\\inforsepal\\urldetailsrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BC4B49-3ED1-4BD6-9C5E-26A3AF64B560}|InforsePAL\\InforseTests.csproj|solutionrelative:inforsepal\\urldetailsrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BC4B49-3ED1-4BD6-9C5E-26A3AF64B560}|InforsePAL\\InforseTests.csproj|S:\\Work\\Projects\\InforseTask\\inforsepal\\inforsetests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D7BC4B49-3ED1-4BD6-9C5E-26A3AF64B560}|InforsePAL\\InforseTests.csproj|solutionrelative:inforsepal\\inforsetests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BC4B49-3ED1-4BD6-9C5E-26A3AF64B560}|InforsePAL\\InforsePAL.Tests.csproj|S:\\Work\\Projects\\InforseTask\\inforsepal\\urlcheckertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BC4B49-3ED1-4BD6-9C5E-26A3AF64B560}|InforsePAL\\InforsePAL.Tests.csproj|solutionrelative:inforsepal\\urlcheckertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BC4B49-3ED1-4BD6-9C5E-26A3AF64B560}|InforsePAL\\InforseTests.csproj|S:\\Work\\Projects\\InforseTask\\inforsepal\\urlrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BC4B49-3ED1-4BD6-9C5E-26A3AF64B560}|InforsePAL\\InforseTests.csproj|solutionrelative:inforsepal\\urlrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF25D3D-5550-48C1-A5CE-CA91277D3ECB}|DAL\\DAL.csproj|S:\\Work\\Projects\\InforseTask\\dal\\repository\\urlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF25D3D-5550-48C1-A5CE-CA91277D3ECB}|DAL\\DAL.csproj|solutionrelative:dal\\repository\\urlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB8B70B-1F27-4128-8E34-E7740C3436C1}|UrlShortener\\UrlShortener.csproj|S:\\Work\\Projects\\InforseTask\\urlshortener\\exceptions\\invalidurlexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFB8B70B-1F27-4128-8E34-E7740C3436C1}|UrlShortener\\UrlShortener.csproj|solutionrelative:urlshortener\\exceptions\\invalidurlexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InforseTests",
+              "DocumentMoniker": "S:\\Work\\Projects\\InforseTask\\InforsePAL\\InforseTests.csproj",
+              "RelativeDocumentMoniker": "InforsePAL\\InforseTests.csproj",
+              "ToolTip": "S:\\Work\\Projects\\InforseTask\\InforsePAL\\InforseTests.csproj",
+              "RelativeToolTip": "InforsePAL\\InforseTests.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-14T16:21:07.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UrlDetailsRepositoryTests.cs",
+              "DocumentMoniker": "S:\\Work\\Projects\\InforseTask\\InforsePAL\\UrlDetailsRepositoryTests.cs",
+              "RelativeDocumentMoniker": "InforsePAL\\UrlDetailsRepositoryTests.cs",
+              "ToolTip": "S:\\Work\\Projects\\InforseTask\\InforsePAL\\UrlDetailsRepositoryTests.cs",
+              "RelativeToolTip": "InforsePAL\\UrlDetailsRepositoryTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T16:21:23.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UrlRepositoryTests.cs",
+              "DocumentMoniker": "S:\\Work\\Projects\\InforseTask\\InforsePAL\\UrlRepositoryTests.cs",
+              "RelativeDocumentMoniker": "InforsePAL\\UrlRepositoryTests.cs",
+              "ToolTip": "S:\\Work\\Projects\\InforseTask\\InforsePAL\\UrlRepositoryTests.cs",
+              "RelativeToolTip": "InforsePAL\\UrlRepositoryTests.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAkwCMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T16:10:05.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UrlRepository.cs",
+              "DocumentMoniker": "S:\\Work\\Projects\\InforseTask\\DAL\\Repository\\UrlRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repository\\UrlRepository.cs",
+              "ToolTip": "S:\\Work\\Projects\\InforseTask\\DAL\\Repository\\UrlRepository.cs",
+              "RelativeToolTip": "DAL\\Repository\\UrlRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:57:03.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InvalidUrlException.cs",
+              "DocumentMoniker": "S:\\Work\\Projects\\InforseTask\\UrlShortener\\Exceptions\\InvalidUrlException.cs",
+              "RelativeDocumentMoniker": "UrlShortener\\Exceptions\\InvalidUrlException.cs",
+              "ToolTip": "S:\\Work\\Projects\\InforseTask\\UrlShortener\\Exceptions\\InvalidUrlException.cs",
+              "RelativeToolTip": "UrlShortener\\Exceptions\\InvalidUrlException.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:56:24.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UrlCheckerTests.cs",
+              "DocumentMoniker": "S:\\Work\\Projects\\InforseTask\\InforsePAL\\UrlCheckerTests.cs",
+              "RelativeDocumentMoniker": "InforsePAL\\UrlCheckerTests.cs",
+              "ToolTip": "S:\\Work\\Projects\\InforseTask\\InforsePAL\\UrlCheckerTests.cs",
+              "RelativeToolTip": "InforsePAL\\UrlCheckerTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:54:55.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "S:\\Work\\Projects\\InforseTask\\UrlShortener\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "UrlShortener\\Controllers\\HomeController.cs",
+              "ToolTip": "S:\\Work\\Projects\\InforseTask\\UrlShortener\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "UrlShortener\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:35:30.979Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
